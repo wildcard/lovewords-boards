@@ -1,0 +1,103 @@
+{
+  "format": "open-board-0.1",
+  "id": "morning-routine",
+  "name": "Morning Routine",
+  "description": "Express needs and activities during morning routine",
+  "locale": "en",
+  "buttons": [
+    {
+      "id": "wake-up",
+      "label": "Wake Up",
+      "background_color": "rgb(255, 235, 59)"
+    },
+    {
+      "id": "brush-teeth",
+      "label": "Brush Teeth",
+      "background_color": "rgb(33, 150, 243)"
+    },
+    {
+      "id": "shower",
+      "label": "Shower",
+      "background_color": "rgb(3, 169, 244)"
+    },
+    {
+      "id": "get-dressed",
+      "label": "Get Dressed",
+      "background_color": "rgb(156, 39, 176)"
+    },
+    {
+      "id": "breakfast",
+      "label": "Breakfast",
+      "background_color": "rgb(255, 152, 0)"
+    },
+    {
+      "id": "drink-water",
+      "label": "Drink Water",
+      "background_color": "rgb(33, 150, 243)"
+    },
+    {
+      "id": "coffee-tea",
+      "label": "Coffee/Tea",
+      "background_color": "rgb(121, 85, 72)"
+    },
+    {
+      "id": "medicine",
+      "label": "Medicine",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "bathroom",
+      "label": "Bathroom",
+      "background_color": "rgb(96, 125, 139)"
+    },
+    {
+      "id": "comb-hair",
+      "label": "Comb Hair",
+      "background_color": "rgb(255, 193, 7)"
+    },
+    {
+      "id": "pack-bag",
+      "label": "Pack Bag",
+      "background_color": "rgb(76, 175, 80)"
+    },
+    {
+      "id": "check-phone",
+      "label": "Check Phone",
+      "background_color": "rgb(158, 158, 158)"
+    },
+    {
+      "id": "shoes-on",
+      "label": "Put Shoes On",
+      "background_color": "rgb(121, 85, 72)"
+    },
+    {
+      "id": "ready-go",
+      "label": "Ready to Go!",
+      "background_color": "rgb(76, 175, 80)"
+    },
+    {
+      "id": "need-help",
+      "label": "Need Help",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "not-ready",
+      "label": "Not Ready Yet",
+      "background_color": "rgb(255, 152, 0)"
+    }
+  ],
+  "images": [],
+  "sounds": [],
+  "grid": {
+    "rows": 4,
+    "columns": 4,
+    "order": [
+      ["wake-up", "brush-teeth", "shower", "get-dressed"],
+      ["breakfast", "drink-water", "coffee-tea", "medicine"],
+      ["bathroom", "comb-hair", "pack-bag", "check-phone"],
+      ["shoes-on", "ready-go", "need-help", "not-ready"]
+    ]
+  },
+  "ext_lovewords_custom": true,
+  "ext_lovewords_created_at": "2026-01-22T00:00:00Z"
+}

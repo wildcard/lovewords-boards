@@ -1,0 +1,67 @@
+{
+  "format": "open-board-0.1",
+  "id": "switch-scanning-optimized",
+  "name": "Switch Scanning Optimized",
+  "description": "Designed for efficient switch scanning with logical groupings",
+  "locale": "en",
+  "buttons": [
+    {
+      "id": "yes",
+      "label": "Yes",
+      "background_color": "rgb(76, 175, 80)"
+    },
+    {
+      "id": "no",
+      "label": "No",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "maybe",
+      "label": "Maybe",
+      "background_color": "rgb(255, 193, 7)"
+    },
+    {
+      "id": "want",
+      "label": "I want",
+      "background_color": "rgb(33, 150, 243)"
+    },
+    {
+      "id": "need",
+      "label": "I need",
+      "background_color": "rgb(156, 39, 176)"
+    },
+    {
+      "id": "feel",
+      "label": "I feel",
+      "background_color": "rgb(255, 152, 0)"
+    },
+    {
+      "id": "help",
+      "label": "Help",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "stop",
+      "label": "Stop",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "more",
+      "label": "More",
+      "background_color": "rgb(76, 175, 80)"
+    }
+  ],
+  "images": [],
+  "sounds": [],
+  "grid": {
+    "rows": 3,
+    "columns": 3,
+    "order": [
+      ["yes", "no", "maybe"],
+      ["want", "need", "feel"],
+      ["help", "stop", "more"]
+    ]
+  },
+  "ext_lovewords_custom": true,
+  "ext_lovewords_created_at": "2026-01-22T00:00:00Z"
+}

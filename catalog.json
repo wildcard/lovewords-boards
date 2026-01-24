@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-01-22T21:30:00Z",
+  "categories": [
+    {
+      "id": "emotions",
+      "name": "Emotions & Feelings",
+      "description": "Express emotions and feelings",
+      "icon": "😊",
+      "boardCount": 2
+    },
+    {
+      "id": "daily-life",
+      "name": "Daily Life",
+      "description": "Everyday activities and routines",
+      "icon": "🏠",
+      "boardCount": 1
+    },
+    {
+      "id": "social",
+      "name": "Social & Conversation",
+      "description": "Social interactions and conversations",
+      "icon": "💬",
+      "boardCount": 1
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "description": "Boards designed for specific access methods",
+      "icon": "♿",
+      "boardCount": 1
+    }
+  ],
+  "boards": [
+    {
+      "id": "basic-emotions",
+      "name": "Basic Emotions",
+      "description": "Express fundamental emotions like happy, sad, angry, scared, surprised",
+      "category": "emotions",
+      "author": "LoveWords Team",
+      "authorUrl": "https://github.com/wildcard/lovewords",
+      "tags": ["emotions", "feelings", "beginner", "core"],
+      "grid": {
+        "rows": 3,
+        "columns": 3
+      },
+      "buttons": 9,
+      "created": "2026-01-22T00:00:00Z",
+      "updated": "2026-01-22T00:00:00Z",
+      "featured": true,
+      "downloads": 0,
+      "url": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/basic-emotions/basic-emotions.obf",
+      "thumbnailUrl": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/basic-emotions/thumbnail.png"
+    },
+    {
+      "id": "feelings-scale",
+      "name": "Feelings Scale",
+      "description": "Rate how you're feeling from 1-10 with visual scale",
+      "category": "emotions",
+      "author": "LoveWords Team",
+      "authorUrl": "https://github.com/wildcard/lovewords",
+      "tags": ["emotions", "scale", "rating", "self-expression"],
+      "grid": {
+        "rows": 4,
+        "columns": 3
+      },
+      "buttons": 12,
+      "created": "2026-01-22T00:00:00Z",
+      "updated": "2026-01-22T00:00:00Z",
+      "featured": true,
+      "downloads": 0,
+      "url": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/feelings-scale/feelings-scale.obf",
+      "thumbnailUrl": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/feelings-scale/thumbnail.png"
+    },
+    {
+      "id": "morning-routine",
+      "name": "Morning Routine",
+      "description": "Express needs and activities during morning routine",
+      "category": "daily-life",
+      "author": "LoveWords Team",
+      "authorUrl": "https://github.com/wildcard/lovewords",
+      "tags": ["morning", "routine", "daily", "activities"],
+      "grid": {
+        "rows": 4,
+        "columns": 4
+      },
+      "buttons": 16,
+      "created": "2026-01-22T00:00:00Z",
+      "updated": "2026-01-22T00:00:00Z",
+      "featured": false,
+      "downloads": 0,
+      "url": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/morning-routine/morning-routine.obf",
+      "thumbnailUrl": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/morning-routine/thumbnail.png"
+    },
+    {
+      "id": "conversation-starters",
+      "name": "Conversation Starters",
+      "description": "Start and maintain conversations with common phrases",
+      "category": "social",
+      "author": "LoveWords Team",
+      "authorUrl": "https://github.com/wildcard/lovewords",
+      "tags": ["conversation", "social", "greetings", "small-talk"],
+      "grid": {
+        "rows": 4,
+        "columns": 4
+      },
+      "buttons": 16,
+      "created": "2026-01-22T00:00:00Z",
+      "updated": "2026-01-22T00:00:00Z",
+      "featured": true,
+      "downloads": 0,
+      "url": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/conversation-starters/conversation-starters.obf",
+      "thumbnailUrl": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/conversation-starters/thumbnail.png"
+    },
+    {
+      "id": "switch-scanning-optimized",
+      "name": "Switch Scanning Optimized",
+      "description": "Designed for efficient switch scanning with logical groupings",
+      "category": "accessibility",
+      "author": "LoveWords Team",
+      "authorUrl": "https://github.com/wildcard/lovewords",
+      "tags": ["switch", "scanning", "accessibility", "motor"],
+      "grid": {
+        "rows": 3,
+        "columns": 3
+      },
+      "buttons": 9,
+      "created": "2026-01-22T00:00:00Z",
+      "updated": "2026-01-22T00:00:00Z",
+      "featured": false,
+      "downloads": 0,
+      "url": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/switch-scanning-optimized/switch-scanning-optimized.obf",
+      "thumbnailUrl": "https://raw.githubusercontent.com/wildcard/lovewords-boards/main/boards/switch-scanning-optimized/thumbnail.png"
+    }
+  ],
+  "featured": [
+    "basic-emotions",
+    "feelings-scale",
+    "conversation-starters"
+  ]
+}

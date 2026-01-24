@@ -1,0 +1,83 @@
+{
+  "format": "open-board-0.1",
+  "id": "feelings-scale",
+  "name": "Feelings Scale",
+  "description": "Rate how you're feeling from 1-10 with visual scale",
+  "locale": "en",
+  "buttons": [
+    {
+      "id": "feeling-header",
+      "label": "How I'm feeling:",
+      "background_color": "rgb(158, 158, 158)"
+    },
+    {
+      "id": "terrible-1",
+      "label": "1 - Terrible",
+      "background_color": "rgb(211, 47, 47)"
+    },
+    {
+      "id": "bad-2",
+      "label": "2 - Bad",
+      "background_color": "rgb(229, 57, 53)"
+    },
+    {
+      "id": "poor-3",
+      "label": "3 - Poor",
+      "background_color": "rgb(244, 67, 54)"
+    },
+    {
+      "id": "low-4",
+      "label": "4 - Low",
+      "background_color": "rgb(255, 112, 67)"
+    },
+    {
+      "id": "okay-5",
+      "label": "5 - Okay",
+      "background_color": "rgb(255, 152, 0)"
+    },
+    {
+      "id": "fine-6",
+      "label": "6 - Fine",
+      "background_color": "rgb(255, 193, 7)"
+    },
+    {
+      "id": "good-7",
+      "label": "7 - Good",
+      "background_color": "rgb(205, 220, 57)"
+    },
+    {
+      "id": "great-8",
+      "label": "8 - Great",
+      "background_color": "rgb(139, 195, 74)"
+    },
+    {
+      "id": "amazing-9",
+      "label": "9 - Amazing",
+      "background_color": "rgb(76, 175, 80)"
+    },
+    {
+      "id": "perfect-10",
+      "label": "10 - Perfect!",
+      "background_color": "rgb(67, 160, 71)"
+    },
+    {
+      "id": "not-sure",
+      "label": "Not Sure",
+      "background_color": "rgb(158, 158, 158)"
+    }
+  ],
+  "images": [],
+  "sounds": [],
+  "grid": {
+    "rows": 4,
+    "columns": 3,
+    "order": [
+      ["feeling-header", "terrible-1", "bad-2"],
+      ["poor-3", "low-4", "okay-5"],
+      ["fine-6", "good-7", "great-8"],
+      ["amazing-9", "perfect-10", "not-sure"]
+    ]
+  },
+  "ext_lovewords_custom": true,
+  "ext_lovewords_created_at": "2026-01-22T00:00:00Z"
+}
