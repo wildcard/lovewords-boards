@@ -1,0 +1,23 @@
+{
+  "format": "open-board-0.1",
+  "id": "conversation-repair",
+  "name": "Conversation Repair",
+  "description": "Four short messages to ask for time, correct a choice, request repetition or take a break.",
+  "locale": "en",
+  "buttons": [
+    {"id": "wait", "label": "Please wait", "background_color": "rgb(255, 255, 255)"},
+    {"id": "correct", "label": "I meant something else", "background_color": "rgb(255, 255, 255)"},
+    {"id": "repeat", "label": "Please repeat that", "background_color": "rgb(255, 255, 255)"},
+    {"id": "break", "label": "I need a break", "background_color": "rgb(255, 255, 255)"}
+  ],
+  "images": [],
+  "sounds": [],
+  "grid": {
+    "rows": 2,
+    "columns": 2,
+    "order": [
+      ["wait", "correct"],
+      ["repeat", "break"]
+    ]
+  }
+}
